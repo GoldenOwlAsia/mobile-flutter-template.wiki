@@ -6,6 +6,7 @@ Flavors allow you to create different versions of your Flutter app with separate
 - A Firebase project for each flavor you want to set up
 
 ## Step 1: Get `firebase_options` using Firebase FlutterFire CLI
+**NOTE:** Each firebase project corresponds to an environment, please repeat this step
 1. Install [Firebase FlutterFire CLI](https://firebase.flutter.dev/docs/cli/#installation)
 2. Use the FlutterFire CLI to generate the correct Dart initialization file for each Flutter flavor, with this command:
 ```
@@ -23,8 +24,9 @@ flutterfire config \
   --ios-bundle-id=com.pingak9.template \
   --android-app-id=com.pingak9.template
 ```
+3. With `google-services.json` and `GoogleService-Info.plist` created from flutterfire, we will move it to follow step 2 and 3 corresponds to the environment
 ## Step 2: Add `google-services.json` for Android
-1. Get `google-services.json` in your Firebase
+1. Get `google-services.json` in your Firebase (If you have file from step 1, you can skip this step)
 - Open the Project setting on your Firebase project
 - Scroll to `Your apps` section
 - Press android app and press download `google-services.json`
@@ -35,7 +37,7 @@ android/app/src
  |- staging/google-services.json
 ```
 ## Step 3: Add `GoogleService-Info.plist` for IOS
-1. Get `google-services.json` in your Firebase
+1. Get `google-services.json` in your Firebase (If you have file from step 1, you can skip this step)
 - Open the Project setting on your Firebase project
 - Scroll to `Your apps` section
 - Press apples app and press download `GoogleService-Info.plist`
