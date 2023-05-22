@@ -47,9 +47,9 @@ ios/config
  |- production/GoogleService-Info.plist
  |- staging/GoogleService-Info.plist
 ```
-## Step 3: Change your app name dependence flavors
+## Step 4: Change your app name dependence flavors
 ### Android
-1. Open file with path
+1. Open the file with the path
 ```
 android/app/src/build.gradle
 ``` 
@@ -72,5 +72,5 @@ android/app/src/build.gradle
 ### IOS
 1. Open XCode from your project
 2. Select your target then “Build Settings” and search `APP_DISPLAY_NAME`
-3. Change to name you want
+3. Change to the name you want
 
