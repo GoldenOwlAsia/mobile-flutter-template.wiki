@@ -1,4 +1,7 @@
 # Setting up Flavors with Multiple Firebase Configurations
+
+- Read more here: https://www.launchclub.io/blog/flutter-flavors-environment-and-app-icons
+
 Flavors allow you to create different versions of your Flutter app with separate configurations, including different Firebase setups. This guide will how to change enviroment firebase to your firebase project. This repo is available for `staging` and `development`.if your project has another requirement, you can create a new environment and read in [document](https://kmtsandeepanie.medium.com/set-up-multiple-firebase-environments-in-flutter-9f88bc284454)
 
 ## Prerequisites
